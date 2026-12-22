@@ -1,124 +1,124 @@
 Package: ros-jazzy-mujoco-ament
 Architecture: amd64
-Version: 0-2026.11.30.22.59
+Version: 0-2026.12.22.17.18
 Priority: optional
 Section: misc
 Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
-Installed-Size: 4526
+Installed-Size: 4527
 Depends: libc6 (>= 2.34)
-Filename: ./ros-jazzy-mujoco-ament_0-2026.11.30.22.59_amd64.deb
-Size: 1485130
-MD5sum: 816a1a8de25dfedea9c21ef46449e310
-SHA1: 3256c0f634bb9b409c305a213ddea88a02acd3dd
-SHA256: b6f69d4ef00f1f4d5957392ee036bec5f7660cd2f87ec3407cb70214e1e7eb6c
-SHA512: 5615a488be4589daaaf7562402cfd2b141e451c6ca96ff5089c6aa7e0488bceb799df7a94fad947a517ca4e0185a4b0cd2fb42e5ae2650555f3c6d331efb81a6
+Filename: ./ros-jazzy-mujoco-ament_0-2026.12.22.17.18_amd64.deb
+Size: 1485278
+MD5sum: 3d75dff396067c43b9935d1782057c7e
+SHA1: 4b4ac5f763e012fc339c4f7fca0a7686d8dfe8f4
+SHA256: cf1cf476fdad16e20baaba4660e73530d8dc52f6af7a2d71be05ba9ec1efe27c
+SHA512: d09e3a9e0ee927c2f252f0561ffa7265ca947bf3e3a82c1ddda723457263a1a55ea37ac25e35dfda73062c168ef9612717884c9e3dc025ad5cf45ff2c9359e57
 Description: Model of legged robot
 
 Package: ros-jazzy-mujoco-ros2-control-dbgsym
 Package-Type: ddeb
 Architecture: amd64
-Version: 0-2026.11.30.23.03
+Version: 0-2026.12.22.17.22
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: ros-jazzy-mujoco-ros2-control
 Maintainer: Sangtaek Lee <sangteak601@gmail.com>
 Installed-Size: 3207
-Depends: ros-jazzy-mujoco-ros2-control (= 0-2026.11.30.23.03)
-Filename: ./ros-jazzy-mujoco-ros2-control-dbgsym_0-2026.11.30.23.03_amd64.ddeb
-Size: 3056522
-MD5sum: be632afb225d2f9b1b5e7c666a49e31c
-SHA1: d5754cbd4999167b7ed4f980317f8ef6628e1515
-SHA256: cc43e2df5ec712d2a611389e7c5bf3819bb4f435427c260605e76342b1a0987f
-SHA512: 6b126e181c63799a5b8e4008986b0d336318b9bab9e5eed54de5388819e2513292fa5c43d7c44c2a127098005a48e600d7a442ea189ccef151edc33c47e71236
+Depends: ros-jazzy-mujoco-ros2-control (= 0-2026.12.22.17.22)
+Filename: ./ros-jazzy-mujoco-ros2-control-dbgsym_0-2026.12.22.17.22_amd64.ddeb
+Size: 3056242
+MD5sum: 48ad0f0610dbd0ae50dd4febfe0e84c9
+SHA1: a3b13a2071b1ad02451bb21e918a4b1084afd005
+SHA256: df83ec9019f3da141d497b5628782797a6b633b400288408c195c6db23e923a3
+SHA512: 66114834371a6d599856d9416031cb6ae384f9ae2240a1e7e50a1e8c6ae99539e2b7111364300c4462ff0e593eadf1b82fc643f15aafbd962940395a43baf362
 Description: debug symbols for ros-jazzy-mujoco-ros2-control
-Build-Ids: 6a37e1bb14301be520ab57d04afdcd37cee0e450 8f15cbb62088f61e63d00afea6b8a584f5eacf5e
+Build-Ids: 0be92196c21b128442b507aafb7efafa5ad07479 3a415e828c8c3ea737f3b13d136a36622b65335e
 
 Package: ros-jazzy-mujoco-ros2-control-demos-dbgsym
 Package-Type: ddeb
 Architecture: amd64
-Version: 0-2026.11.30.23.00
+Version: 0-2026.12.22.17.19
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: ros-jazzy-mujoco-ros2-control-demos
 Maintainer: Sangtaek Lee <sangteak601@gmail.com>
 Installed-Size: 5333
-Depends: ros-jazzy-mujoco-ros2-control-demos (= 0-2026.11.30.23.00)
-Filename: ./ros-jazzy-mujoco-ros2-control-demos-dbgsym_0-2026.11.30.23.00_amd64.ddeb
-Size: 4634626
-MD5sum: 6fbe964045c4d161aa642cc51a8e4b5c
-SHA1: 809f37d38d54a58489dcc156f015db61db0c9d76
-SHA256: f9f4f78a3ba6577b8af6117dcb84a05ffdff61852252dda9546d6dcdfae96f5e
-SHA512: d4fc8905a46300709fc4c7d6aa423fc8c24f0696473d6229726a622e5c414f04f224cf58ab12e2525337395694dd39b952c430f9986f77d501fe31567f29bb2e
+Depends: ros-jazzy-mujoco-ros2-control-demos (= 0-2026.12.22.17.19)
+Filename: ./ros-jazzy-mujoco-ros2-control-demos-dbgsym_0-2026.12.22.17.19_amd64.ddeb
+Size: 4636478
+MD5sum: c343c0c065a3ff94a8776e723f207400
+SHA1: 873746539fabd87c4b5f976fd87d3754b32f4299
+SHA256: 945b27beb6340b67ea41432a60673fb37ce335426e887b2642ccda420faa12b8
+SHA512: 02b0d6573dfcc658d632a3c6bbcf183d1b546de2eaa4342840d2bcdeea170d5735c74571869c7e5918f66bd84b89301ce5fadee9e273cc23d447f71d4aa64ef1
 Description: debug symbols for ros-jazzy-mujoco-ros2-control-demos
-Build-Ids: 2d7153564153d64ff55044a914e8f6c3fbdb19aa 37249fe777b295095683523c085304e8dff91f34 9feacf1b8d263b4aa8e013e89eac9da50cb7d734 a1f16056516e5b4e7176c9c50f655b95db6b619d ce349c53a0f957cb21b3fd645564a56adc9a045b ece0aeb45ecea0473b1767d4b8798bd78beecf81 ff9d2f6106dd3c46e69e7bdc0ca853b6c744aa7d
+Build-Ids: 1e4e742bf45d47839601ca58aaba06516329c9f2 31340f4dc6f26d1420655793d3fd008e5696d84e 43c6610236f83090dae9a5da79a2e978ea9d414d 58a26f0f853a86b7c33a37849ee7f9154906d99f 78ce7f0089b4da0549d20c4620104a2cfbcf6ec6 7d41132ab8042c20badeff14138ef25c5e466a05 da5ba440b9a2dabb6c668a3532a65d2ee15fb49a
 
 Package: ros-jazzy-mujoco-ros2-control-demos
 Architecture: amd64
-Version: 0-2026.11.30.23.00
+Version: 0-2026.12.22.17.19
 Priority: optional
 Section: misc
 Maintainer: Sangtaek Lee <sangteak601@gmail.com>
 Installed-Size: 1020
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-control-msgs, ros-jazzy-force-torque-sensor-broadcaster, ros-jazzy-imu-sensor-broadcaster, ros-jazzy-joint-trajectory-controller, ros-jazzy-position-controllers, ros-jazzy-rclcpp, ros-jazzy-rclcpp-action, ros-jazzy-std-msgs, ros-jazzy-velocity-controllers
-Filename: ./ros-jazzy-mujoco-ros2-control-demos_0-2026.11.30.23.00_amd64.deb
-Size: 143034
-MD5sum: e5bc295b144fde0a9e5404404fb8a88d
-SHA1: aba6c0ddd66c9d82933605106f5fcc5684e18315
-SHA256: 471896a490e45ae21ba15c62ad833a14e302768c4bc658d57dd5edb495d69623
-SHA512: 32c9c1623c610af7a2754b52fcef731277c03cf5d9f9b443938533b2ecc0fd4dcf96696a285a509f5639569ed77188c9d5171e73bd3f5716755e56d763ef6b16
+Filename: ./ros-jazzy-mujoco-ros2-control-demos_0-2026.12.22.17.19_amd64.deb
+Size: 143032
+MD5sum: baabd1494059e6c1ffbe9503ba3a2998
+SHA1: 8a96ca5fd126bd0d44f7213be5b0abb5bc650554
+SHA256: aa3bc31136d8885441f0e1c952c3010e9b1b408bb3c076cf3f341e8a72f69210
+SHA512: f12aa134dfd1571ada161a90fb1123c8c9d6a02d2ae2798a9a83b408273e94541e538cb841a83b2a9b2c89a6dfce45c7c58d47681f0391ff63d10818d823d4fd
 Description: mujoco_ros2_control_demos
 
 Package: ros-jazzy-mujoco-ros2-control
 Architecture: amd64
-Version: 0-2026.11.30.23.03
+Version: 0-2026.12.22.17.22
 Priority: optional
 Section: misc
 Maintainer: Sangtaek Lee <sangteak601@gmail.com>
 Installed-Size: 542
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-mujoco-ament, libeigen3-dev, libglfw3-dev, ros-jazzy-controller-manager, ros-jazzy-effort-controllers, ros-jazzy-hardware-interface, ros-jazzy-joint-limits, ros-jazzy-joint-state-broadcaster, ros-jazzy-mujoco-sim-ros2, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-ros2controlcli, ros-jazzy-urdf
-Filename: ./ros-jazzy-mujoco-ros2-control_0-2026.11.30.23.03_amd64.deb
-Size: 162608
-MD5sum: 2cb5279ef18508129cd80fad02c1df14
-SHA1: a05f2df97d2faf886cce7c795194a00b77dd7eb7
-SHA256: f51c861ca2e2ca62d7eac7e8a2837c93ad06e1f589dee6f178f5eea97dd4083c
-SHA512: 2fbcd2bf3f9e1e3d2d72a7002ac6272d097cc8c88c7a0363c1d7b74bf6a0681ab593f11e3fa4e23ee34a9138c1cdb8ce45929284532f6450ad0ecdc285106f22
+Filename: ./ros-jazzy-mujoco-ros2-control_0-2026.12.22.17.22_amd64.deb
+Size: 162616
+MD5sum: 355337e50c9bd7ff080e2f5bb82d7e82
+SHA1: 420a9a51e8968387705db731bc794e2a09547514
+SHA256: 696173c7808f1faa2e63e8ca8c06d8b00732e4bda5874dd26db928fa4e90a0c1
+SHA512: 93eab210ca1512434cdf71123cef75a216e2729a00daa4c1006c345910ccf58a951ee740331538ce132a0d546d0753665fa76e218d502e0b8fa6b63046721c79
 Description: mujoco_ros2_control
 
 Package: ros-jazzy-mujoco-sim-ros2-dbgsym
 Package-Type: ddeb
 Architecture: amd64
-Version: 0-2026.11.30.23.01
+Version: 0-2026.12.22.17.21
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
 Source: ros-jazzy-mujoco-sim-ros2
 Maintainer: rdu <ruixiang.du@gmail.com>
 Installed-Size: 1914
-Depends: ros-jazzy-mujoco-sim-ros2 (= 0-2026.11.30.23.01)
-Filename: ./ros-jazzy-mujoco-sim-ros2-dbgsym_0-2026.11.30.23.01_amd64.ddeb
-Size: 1816326
-MD5sum: 2c1d2b3cec3f1a508c0eb4cd791d1ec3
-SHA1: b2deb36a620d30e90bf73cdec70bcc07c453d30f
-SHA256: 20d87b62f0f31b58e66d4897d272bd8a4c84638402647c07538f0fd10096d41a
-SHA512: f2f6a9cc8d23b68f292778e4f75252ea9030ab6de1028a80834f062431afd170bf0be7404fb39c4e7c729aebcfa2f7094a67365489f4f1c5f4f16321f8f5712f
+Depends: ros-jazzy-mujoco-sim-ros2 (= 0-2026.12.22.17.21)
+Filename: ./ros-jazzy-mujoco-sim-ros2-dbgsym_0-2026.12.22.17.21_amd64.ddeb
+Size: 1816412
+MD5sum: 1fed7de8f709a96c7bcd36c3a88e02ee
+SHA1: 1cc5ef675931b259189c1ca51f3e458f7e6ff5b1
+SHA256: 354aeeaf1db26911dc0b0c3a1fb400dc6d24a5d0a98ef3e238633fd7cd772615
+SHA512: fdbcd5142ea0bd68f71e5d4a3241ee6a7a2c721cdb47541e17028c9838fcd785033d991dd3931c80481cb591d0d8a9cecfc17dd5c88c0c084f7409043b6bb0db
 Description: debug symbols for ros-jazzy-mujoco-sim-ros2
-Build-Ids: be68e24db6867f1464e7bb20376ba2f67b10de90
+Build-Ids: 3850886a75655957a875ff89d5b9e1d34d71d790
 
 Package: ros-jazzy-mujoco-sim-ros2
 Architecture: amd64
-Version: 0-2026.11.30.23.01
+Version: 0-2026.12.22.17.21
 Priority: optional
 Section: misc
 Maintainer: rdu <ruixiang.du@gmail.com>
 Installed-Size: 543
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libglfw3 (>= 3.2), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-mujoco-ament, git, libglfw3-dev, ros-jazzy-ament-index-cpp, ros-jazzy-controller-manager, ros-jazzy-pluginlib, ros-jazzy-rclcpp
-Filename: ./ros-jazzy-mujoco-sim-ros2_0-2026.11.30.23.01_amd64.deb
-Size: 194670
-MD5sum: f95a32078e4c9e9f1357bb78d75934af
-SHA1: c18204f7230abb1840b3e0e7d31c367e431be1bd
-SHA256: 203b94591ac3fc30d8bdefa8e8303f5f8397a29082efb2ab4256c98c419b2704
-SHA512: b75a3272872ff50568e9f14db315e1bd91b4d9fc368d9039e97cc9d8c9ce89515b9a2ba09c1add1acb01db63be141e8f951bc4b922970540c7264c3db1f8a0bb
+Filename: ./ros-jazzy-mujoco-sim-ros2_0-2026.12.22.17.21_amd64.deb
+Size: 194662
+MD5sum: 15f36b88d5ee2ed4fe5d4bd54475f794
+SHA1: 4c65d85a5e41fffbeb33fe3013309b54027c4726
+SHA256: ed8df26d9aa5bb2000ca1c4a9d1c699d08cd3a05e1b56ca2e7c77e83f9d1aab8
+SHA512: 2e6ff5ac06ec0896cb43d0f484568490cffe097db46068206f20e91ab726f470d7114adc6baf9fea6ca0515e9533d9739f08e5a12a025c0516011a9d20778819
 Description: Mujoco simulate app with ROS2 integration
 
